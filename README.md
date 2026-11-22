@@ -4,9 +4,9 @@ Web Programming Assignment 02
 
 - Student: Talha Malik
 - Roll number: 24I-2066
-- Section: ADD_SECTION
+- Section: C
 - Repository: https://github.com/talhamalik94/campus-books-a2
-- Deployment: ADD_DEPLOYMENT_URL
+- Deployment: https://campus-books-omega.vercel.app
 
 ## Business profile
 
